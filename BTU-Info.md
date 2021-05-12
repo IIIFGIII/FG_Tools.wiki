@@ -5,7 +5,7 @@ BTU is simple tools inspired by [this script for 3Ds Max](http://www.scriptspot.
 
 Of course many diferent variations of " for Unreal " addons already exist. But most of them not contain instruments for copying objects to UE or (IMO) designed in strange way with strange  " solutions ". So I started learn python to be able to make my own addon and here it is.
 
-**This addon designed to just work.** *I had experience of using addon for trsnsfer to UE when I spent hour+ time to just geuss how to make this shit it work... This is bad experience.* You can just install, just select your objects and do batch export, then just copy objects to UE and paste actors and it work without touching any settings.
+**This addon designed to just work.** *I had experience of using addon for trsnsfer to UE when I spent hour+ time to just geuss how to make this shit work... This is bad experience.* You can just install, just select your objects and do batch export, then just copy objects to UE and paste actors and all it work without touching any settings.
 
 ---------------------------------------------------------------------------------------------------------------------------------
 
