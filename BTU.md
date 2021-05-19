@@ -1,4 +1,3 @@
-![BTU title image](https://i.imgur.com/LqdCvL9.png)
 BTU is simple tools inspired by [this script for 3Ds Max](http://www.scriptspot.com/3ds-max/scripts/3ds-max-to-ue4-fbx-scene-export) I used for all time I worked with UE and 3DMax as main modeling software. Now I swithched to Blender.
 
 ---------------------------------------------------------------------------------------------------------------------------------
