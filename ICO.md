@@ -2,4 +2,10 @@ Nothing special - just list of icons existing in Blender assigned to buttons wit
 
 ![](https://i.imgur.com/JTJzry3.png)
 
-![](https://i.imgur.com/K4NpnJ9.gif)
+![](https://i.imgur.com/uifzxgT.gif)
+
+You can also filter names and change sorting method from Blender list as is to alphabetically sorted.
+
+![](https://i.imgur.com/MM1TD5E.gif)
+
+![](https://i.imgur.com/C7NXZEC.gif)
