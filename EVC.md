@@ -44,7 +44,7 @@ Randomization could be done per Loop (face corner), Vertex, Polygon or Element (
 
 # **Get Color**
 
-Color picker for easy getting vertex color values from mesh or inspecting such values. Unlike default Blender color picker (which is working with screen pixels) this tool is actually raycasting with checking/getting vertex color data values from loop closest to raycast hit localion. Tool designed in a way that allow it ignore non mesh objects and hidden polygons. You also have on screen bar with RGB/A samples/values preview for convenience. Sometimes digging through complex meshes data might be slow so if you move cursor/click "to fast" you may get different then on preview value (click initiate separate raycast which will get value on exact cursor position).
+Color picker for easy getting vertex color values from mesh or inspecting such values. Unlike default Blender color picker (which is working with screen pixels) this tool is actually raycasting with checking/getting vertex color data values from loop closest to raycast hit localion. Tool designed in a way that allow it ignore non mesh objects and hidden polygons. You also have on screen bar with RGB/A samples/values preview for convenience. Digging through complex meshes data might be slow so if you move cursor/click "to fast" you possibly may get values different than preview values (left mouse clicking initiate separate raycast which will get value on exact cursor position).
  
 ![export gif](https://i.imgur.com/V6Hztu5.gif)
 
