@@ -42,6 +42,16 @@ Randomization could be done per Loop (face corner), Vertex, Polygon or Element (
 
 ![export gif](https://i.imgur.com/XetDYuW.gif)
 
+# **Get Color**
+
+Color picker for easy getting vertex color values from mesh or inspecting such values. Unlike default Blender color picker (which is working with screen pixels) this tool is actually raycasting with checking/getting vertex color data values from loop closest to raycast hit localion. Tool designed in a way that allow it ignore non mesh objects and hidden polygons. You also have on screen bar with RGB/A samples/values preview for convenience. Sometimes digging through complex meshes data might be slow so if you move cursor/click "to fast" you may get different then on preview value (click initiate separate raycast which will get value on exact cursor position).
+ 
+![export gif](https://i.imgur.com/V6Hztu5.gif)
+
+For cases when you need to get values only from model you currently editing or for local view mode you have option to limit raycast checking only to selected objects.
+
+![export gif](https://i.imgur.com/aD5IKHk.gif)
+
 # **Select Similar** 
 
 I found that blende has lot of "select similar" options but not for vertex color. So here it is. You can select + and - threshold range to compare color separately (e.g. you want to selec all from R 128 and above, up to R 194). You have two modes Vertices and Faces. In Vertices mode vertex will be selected if at least one of loops this vertex belong to fits to your search parameters. In Faces mode face will be selected if all loops that belong to this face fits to search parameters.
