@@ -28,11 +28,11 @@ EVC (editing vertex color) addon is designed for more technical side of vertex c
 
 # **Multiply + Power** 
 
-![export gif](https://i.imgur.com/DorlQg6.gif)
+![export gif](https://i.imgur.com/T0aBsZ0.gif)
 
 # **Invert** 
 
-![export gif](https://i.imgur.com/b6nPFE1.gif)
+![export gif](https://i.imgur.com/MBcoK9Z.gif)
 
 # **Color Palette** 
 
