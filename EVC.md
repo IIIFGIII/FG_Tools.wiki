@@ -1,5 +1,7 @@
 EVC (editing vertex color) addon is designed for more technical side of vertex color works. It allow you to edit vertex colors right from edit mode and provide you with additional tools for more uncommon tasks such like color randomizator, color move/copy/swap between channels, multiply/power and invert.
 
+For more detailed information please check [this video manual](http://www.scriptspot.com/3ds-max/scripts/3ds-max-to-ue4-fbx-scene-export).
+
 ---------------------------------------------------------------------------------------------------------------------------------
 
 # **Set/Add/Subtract**
