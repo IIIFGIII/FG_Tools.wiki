@@ -2,6 +2,8 @@ EVC (editing vertex color) addon is designed for more technical side of vertex c
 
 For more detailed information please check [this video manual](http://www.scriptspot.com/3ds-max/scripts/3ds-max-to-ue4-fbx-scene-export).
 
+Big thanks to [Yuriy Bozhyk](https://www.linkedin.com/in/yuriy-bozhyk-1390a6124/) for help with design decisions and testing :) Юра ти супер стар!!!
+
 ---------------------------------------------------------------------------------------------------------------------------------
 
 # **Set/Add/Subtract**
