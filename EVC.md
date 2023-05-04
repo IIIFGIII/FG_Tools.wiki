@@ -6,6 +6,12 @@ Big thanks to [Yuriy Bozhyk](https://www.linkedin.com/in/yuriy-bozhyk-1390a6124/
 
 ---------------------------------------------------------------------------------------------------------------------------------
 
+# **Hotkey Addon Panel**
+
+You can bind hotkey to operator *fgt.evc_set_color_popup* to call same addon UI as one you have on side panel. No need to do any additional moves, write script or install addon like PME for custom pannels.
+
+![export gif](https://i.imgur.com/BS6W7BF.gif)
+
 # **Set/Add/Subtract**
 
 Main feature. Operator that allow you to manipulate vertex colors on your model by setting, adding and subtracting vertex color values for specvic channels and selections depending on selected mode.
