@@ -87,3 +87,9 @@ Another tool for "specific" cases. You changed your mind, your circumstances was
 I cant add color representation to addon UI so only numeric values, but in case you need often switch between some very specific values and you do not want to type them manually - this feature for you. Save your values set then one button click and you have it back.
 
 ![export gif](https://i.imgur.com/AHZNo1q.gif)
+
+---------------------------------------------------------------------------------------------------------------------------------
+
+# **Detailed Descriptions** 
+
+![export gif](https://i.imgur.com/U2ymEA3.jpg)
