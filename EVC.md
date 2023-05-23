@@ -8,9 +8,9 @@ Big thanks to [Yuriy Bozhyk](https://www.linkedin.com/in/yuriy-bozhyk-1390a6124/
 
 # **Hotkey Addon Panel**
 
-You can bind hotkey to operator *fgt.evc_set_color_popup* to call same addon UI as one you have on side panel. No need to do any additional moves, write script or install addon like PME for custom pannels.
+You can bind hotkey to operator *fgt.evc_panel_popup* to call same addon UI as one you have on side panel. No need to do any additional moves, write script or install addon like PME for custom pannels.
 
-![export gif](https://i.imgur.com/BS6W7BF.gif)
+![export gif](https://i.imgur.com/Y2TMzjI.gif)
 
 # **Set/Add/Subtract**
 
