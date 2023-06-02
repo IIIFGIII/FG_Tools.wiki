@@ -92,4 +92,4 @@ I cant add color representation to addon UI so only numeric values, but in case 
 
 # **Detailed Descriptions** 
 
-![export gif](https://i.imgur.com/U2ymEA3.jpg)
+![export gif](https://i.imgur.com/nLJjTTB.jpg)
